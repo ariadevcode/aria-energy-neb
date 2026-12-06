@@ -7,7 +7,7 @@
 
 **The NEB miner of AriaPool. NVIDIA GPU and x86-64 CPU, Windows 10 and 11.**
 
-[AriaPool NEB](https://pool.ariabrain.com/neb.html) | [Discord](https://discord.gg/KNBPDb9aSj) | Windows 64-bit | binaries only
+[AriaPool NEB](https://pool.ariabrain.com/neb.html) | [Discord](https://discord.gg/Vtfj4hNA8y) | Windows 64-bit | binaries only
 
 Aria Energy NEB mines NEB (nebhash), the proof of work where every attempt is one training step of the chain's
 neural networks. It is developed by the AriaPool team. This repository publishes the Windows builds. The Linux and
@@ -28,6 +28,8 @@ HiveOS builds are on the [AriaPool NEB page](https://pool.ariabrain.com/neb.html
 - [License](#license)
 
 ## Highlights
+- **Ready for block 30420.** From 4.1.0 the miners mine the NEB network before and after its upgrade at block
+  30420 and switch to the new rules by themselves, without a restart. Every NEB miner needs an update for this block.
 - **Two miners, one download.** `aria-energy-neb-gpu.exe` for NVIDIA GPUs, `aria-energy-neb.exe` for x86-64 CPUs.
 - **Checked at every start.** Each engine is checked against the reference when the miner starts, and every share
   found on the GPU is checked again on the CPU before it is sent.
@@ -142,7 +144,7 @@ published: download only from the releases of this repository or from the AriaPo
   Manager stops both.
 
 ## Support
-- [Aria DevCode Discord](https://discord.gg/KNBPDb9aSj)
+- [Aria DevCode Discord](https://discord.gg/Vtfj4hNA8y)
 - [AriaPool NEB](https://pool.ariabrain.com/neb.html): live stats, blocks, payments
 
 ## License

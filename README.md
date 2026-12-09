@@ -28,8 +28,8 @@ HiveOS builds are on the [AriaPool NEB page](https://pool.ariabrain.com/neb.html
 - [License](#license)
 
 ## Highlights
-- **Ready for block 30420.** From 4.1.0 the miners mine the NEB network before and after its upgrade at block
-  30420 and switch to the new rules by themselves, without a restart. Every NEB miner needs an update for this block.
+- **Made for the upgraded NEB network.** Since block 30420 the network needs version 4.1.0 or newer. Version 4.2.1
+  mines with a new engine for the combined attempts and runs it on every GPU of a rig, in one miner.
 - **Two miners, one download.** `aria-energy-neb-gpu.exe` for NVIDIA GPUs, `aria-energy-neb.exe` for x86-64 CPUs.
 - **Checked at every start.** Each engine is checked against the reference when the miner starts, and every share
   found on the GPU is checked again on the CPU before it is sent.

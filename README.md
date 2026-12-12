@@ -28,8 +28,9 @@ HiveOS builds are on the [AriaPool NEB page](https://pool.ariabrain.com/neb.html
 - [License](#license)
 
 ## Highlights
-- **Made for the upgraded NEB network.** Since block 30420 the network needs version 4.1.0 or newer. Version 4.3.0
-  mines with the engine for the combined attempts and runs it on every GPU of a rig, in one miner.
+- **Made for the upgraded NEB network.** Since block 30420 the network needs version 4.1.0 or newer. Version 4.4.0
+  has a faster engine for the combined attempts on RTX 30 and RTX 50 series and runs it on every GPU of a rig, in one
+  miner. It also fixes a lost block at every start on some GPUs.
 - **NEB sky search, off by default.** With `--sky http://sky.neuralenginebyte.org`, the CPU also helps the NEB team look
   through telescope images for stars whose light dips at regular times, at low priority: the speed of the GPUs does not move.
 - **Two miners, one download.** `aria-energy-neb-gpu.exe` for NVIDIA GPUs, `aria-energy-neb.exe` for x86-64 CPUs.
